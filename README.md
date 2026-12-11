@@ -55,6 +55,9 @@ pip install -r requirements.txt -U
 pip3 install torch==1.13.1+cu117 torchvision==0.14.1+cu117 torchaudio==0.13.1 --extra-index-url https://download.pytorch.org/whl/cu117
 ```
 
+For support for sm_90 (NVIDIA H200 GPU card on the hopper partition at the AMU Mesocentre:
+```pip install torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cu121```
+
 # Execution example in Windows Subsystem for Linux 2 (WSL2):
 `python fondue_eval_simpleitk.py --in_name /full/path/to/mri_image.nii --keep_dims True --intensity_range_mode 0`
 
